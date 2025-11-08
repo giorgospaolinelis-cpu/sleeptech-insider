@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sleeptechinsider.vercel.app/api/sitemap
+

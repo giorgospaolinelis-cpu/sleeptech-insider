@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Oura Ring Gen3 Horizon",
+    "slug": "oura-ring-gen3-horizon",
+    "headline": "Precision sleep and readiness wearable trusted by top performers.",
+    "summary": "Tracks HRV, temperature, SpO₂, and nightly movement to guide better recovery.",
+    "affiliate_url": "https://www.amazon.com/dp/B0B5LZ8P3X?tag=AFFILIATE_TAG",
+    "image_url": "https://images.unsplash.com/photo-1582719478141-9e34793b8f94?auto=format&fit=crop&w=800&q=80",
+    "category": "wearable",
+    "price": "$299",
+    "specs": {
+      "metrics": "HRV, Resting HR, Temp variation",
+      "battery": "7 days",
+      "extras": "Readiness, Sleep Staging"
+    },
+    "source_url": "https://ouraring.com",
+    "source_kind": "manual"
+  },
+  {
+    "title": "Eight Sleep Pod 4 Cover",
+    "slug": "eight-sleep-pod-4-cover",
+    "headline": "AI-driven cooling and heating from 55ºF to 110ºF for deeper sleep.",
+    "summary": "Active temperature control plus advanced sleep insights for couples and hot sleepers.",
+    "affiliate_url": "https://shareasale.com/r.cfm?b=XXXXX&tag=AFFILIATE_TAG",
+    "image_url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80",
+    "category": "bed",
+    "price": "$3,249",
+    "specs": {
+      "cooling_range": "55ºF-110ºF",
+      "sleep_tracking": "Yes",
+      "installation": "Works with existing mattress"
+    },
+    "source_url": "https://www.eightsleep.com",
+    "source_kind": "manual"
+  },
+  {
+    "title": "Hatch Restore 2",
+    "slug": "hatch-restore-2-sleep-light",
+    "headline": "Sunrise alarm clock and calming wind-down audio in one elegant device.",
+    "summary": "Guided rest routines, smart light cues, and personalized sleep scenes.",
+    "affiliate_url": "https://www.amazon.com/dp/B0B1B8QPWG?tag=AFFILIATE_TAG",
+    "image_url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80",
+    "category": "lighting",
+    "price": "$199",
+    "specs": {
+      "features": "Sunrise alarm, soundscapes, meditations",
+      "app": "iOS + Android",
+      "warranty": "1 year"
+    },
+    "source_url": "https://www.hatch.co",
+    "source_kind": "manual"
+  }
+]
+
